@@ -33,3 +33,29 @@ My Goals
 Let's Connect
 
 I'm open to learning, collaboration and opportunities to contribute to technology projects.
+
+
+
+Data Analysis Projects
+
+Monthly Retirement Expenses Analysis
+
+Project Overview
+
+A Python-based data analysis project exploring monthly retirement expenses and spending patterns.
+
+Objectives
+
+- Analyse monthly retirement expenditure.
+- Identify major spending categories.
+- Explore spending patterns.
+- Generate insights for retirement budgeting.
+
+Tools Used
+
+- Python
+- Google Colab
+- Pandas
+- Data Analysis and Visualization
+
+Project Notebook: "monthly-retirement-expenses-analysis.ipynb"
