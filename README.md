@@ -1,16 +1,35 @@
-## Hi there 👋
+Hello, I'm Chantelle Igbo 👋
 
-<!--
-**chantelle-dev-source/Chantelle-dev-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm an IT and Computer Science enthusiast building practical skills and experience through technology, research and open-source collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My Areas of Interest
+
+- Data Analysis
+- Artificial Intelligence (AI)
+- Python Programming
+- Computer Science
+- Open-Source Development
+
+What I'm Currently Learning
+
+- Python programming
+- Git and GitHub
+- Data analysis and visualisation
+- Open-source contribution
+
+Projects
+
+- Efina 2019 – Project details coming soon.
+
+My Goals
+
+- Contribute to meaningful open-source projects.
+- Develop practical AI and data analysis skills.
+- Collaborate with international technology communities.
+- Continue growing as a technology professional.
+
+Let's Connect
+
+I'm open to learning, collaboration and opportunities to contribute to technology projects.
