@@ -1,61 +1,59 @@
-Hello, I'm Chantelle Igbo 👋
-
-Welcome to my GitHub profile!
-
-I'm an IT and Computer Science enthusiast building practical skills and experience through technology, research and open-source collaboration.
-
-My Areas of Interest
-
-- Data Analysis
-- Artificial Intelligence (AI)
-- Python Programming
-- Computer Science
-- Open-Source Development
-
-What I'm Currently Learning
-
-- Python programming
-- Git and GitHub
-- Data analysis and visualisation
-- Open-source contribution
-
-Projects
-
-- Efina 2019 – Project details coming soon.
-
-My Goals
-
-- Contribute to meaningful open-source projects.
-- Develop practical AI and data analysis skills.
-- Collaborate with international technology communities.
-- Continue growing as a technology professional.
-
-Let's Connect
-
-I'm open to learning, collaboration and opportunities to contribute to technology projects.
-
-
-
-Data Analysis Projects
-
-Monthly Retirement Expenses Analysis
+Monthly Retirement Expenses Analysis in Nigeria
 
 Project Overview
 
-A Python-based data analysis project exploring monthly retirement expenses and spending patterns.
+This project demonstrates the use of Python for analysing and visualising monthly household expenditure patterns using an illustrative dataset.
 
-Objectives
+The analysis focuses on six expenditure categories: food, healthcare, electricity, transport, housing and entertainment.
 
-- Analyse monthly retirement expenditure.
-- Identify major spending categories.
-- Explore spending patterns.
-- Generate insights for retirement budgeting.
+Project Objectives
 
-Tools Used
+- Calculate total monthly expenditure.
+- Examine spending patterns across expenditure categories.
+- Calculate percentage contributions.
+- Identify the highest and lowest spending categories.
+- Present findings through visualisations.
+
+Tools and Technologies
 
 - Python
-- Google Colab
 - Pandas
-- Data Analysis and Visualization
+- Matplotlib
+- Google Colab
+- GitHub
 
-Project Notebook: "monthly-retirement-expenses-analysis.ipynb"
+Dataset
+
+The project uses illustrative monthly expenditure figures denominated in Nigerian Naira (₦).
+
+The dataset is created for educational and demonstration purposes. It does not represent actual survey findings or the average spending of Nigerian retirees.
+
+Key Findings
+
+- Total monthly expenditure: ₦140,000.
+- Highest expenditure category: Food (₦45,000).
+- Lowest expenditure category: Entertainment (₦10,000).
+- Food accounts for approximately 32.14% of total expenditure.
+
+Visualisation
+
+The project includes a bar chart showing monthly expenditure across the six categories.
+
+Skills Demonstrated
+
+- Data organisation and preparation.
+- Python programming.
+- Data manipulation using Pandas.
+- Data visualisation using Matplotlib.
+- Basic statistical calculations.
+- Interpretation and communication of analytical findings.
+
+Conclusion
+
+This project demonstrates how Python can be used to organise, analyse and communicate financial data in a clear and structured manner.
+
+Author
+
+Chantelle Igbo
+
+Aspiring Data Analyst | Administrative and Data Support Professional
